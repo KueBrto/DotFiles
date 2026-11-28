@@ -2,7 +2,7 @@
 
 Minimalist Wayland environment on **Void Linux**.
 
-![preview](./showcase/images/preview.png)
+![image](./showcase/image.png)
 
 ## stack
 
